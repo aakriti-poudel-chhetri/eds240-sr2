@@ -1,0 +1,45 @@
+---
+title: "Mid-course Reflection (SR #2)"
+author: "Aakriti Poudel"
+date: 2026-02-06
+---
+
+::: callout-note
+*For the full assignment description and grading specifications, please see the course website: <https://eds-240-data-viz.github.io/course-materials/assignments/SR2-midcourse.html>*
+:::
+
+## Reflect on your progress
+
+-   [ ] **1. How have you progressed towards your learning goals for this course?**
+
+    **Answer:** I feel like I have made significant progress towards my learning goals for this course. The course has deepened my understanding of both the data visualization process and the diverse techniques available. I have been introduced to visualization methods I had not previously encountered, which has revealed the considerable depth and creative potential within this field. Moving forward, I aim to develop the skills necessary to design innovative and distinctive visualizations.
+
+-   [ ] **2. What skills are you proud of developing?**
+
+    **Answer:** Before taking this course, I lacked proper understanding of sequencing for visualization code. Through this course, I have gained knowledge about selecting appropriate plot types for different data types and analytical purposes. This skill, matching visualization methods to data characteristics, is what I consider the most essential thing I have learned so far.
+
+-   [ ] **3. If you've needed help, how have you sought it out? If you haven't sought out help, why not?**
+
+    **Answer:** I do not hesitate to ask for help when I need one. I seek help from my instructor during office hours. I consult with my cohorts, who are very helpful.
+
+-   [ ] **4. Looking forward, how have your learning goals changed? Have they stayed the same?**
+
+    **Answer:** I am genuinely drawn to the creative dimension of data visualization. The field offers opportunities for artistic expression. I now recognize that effective data visualization is a skill rather than a technical task. I want to develop this competency specifically for environmental communication.
+
+-   [ ] **5. What topics have excited you the most (so far)? Have you spent time or efforts outside of class and / or the assignments diving deeper into any of these topics? If yes, what did you learn?**
+
+    **Answer:** I found the lectures on selecting appropriate graphic forms and creating choropleth maps interesting. Understanding how to match visualization techniques to data types is important, and choropleth map integrates well with geospatial data analysis. I now apply these techniques across all visualization tasks. Additionally, I have begun exploring online resources with comprehensive documentation on data visualization methods, which has enabled me to experiment with different plot types.
+
+## (Optional) Share any feedback you might have about the class
+
+-   [ ] **1. How would you change the structure of this course, if at all? If you wouldn't, what in particular about the structure has been working well for you?**
+
+    **Answer:** This course would have been more helpful during fall quarter, when we were learning to create effective plots.
+
+-   [ ] **2. Is there anything about this course that you are really enjoying? Anything that isn't working for you?**
+
+    **Answer:** I am enjoying all components of this course so far.
+
+-   [ ] **3. What else would you like me to know about your experience in the course thus far?**
+
+    **Answer:** My experience in this course has been positive and engaging.
